@@ -17,7 +17,7 @@ import pdf_reports
 # ==========================================
 
 st.set_page_config(
-    page_title="ElectroCalc AI",
+    page_title="ElectroCalc AI - Electrical & Electronics Engineering Calculator",
     page_icon="⚡",
     layout="wide",
     initial_sidebar_state="expanded"
