@@ -1,8 +1,12 @@
 # ⚡ ElectroCalc AI
 
-**AI-Powered Engineering Calculator and Learning Platform**
+### AI-Powered Engineering Learning Platform
 
-ElectroCalc AI is an intelligent learning platform designed for engineering students. It combines engineering calculations, formula references, circuit simulations, and AI-powered explanations in one application.
+ElectroCalc AI helps Electrical and Electronics Engineering students solve calculations, understand formulas, explore circuits, and learn engineering concepts using AI.
+
+**Topics:** Electrical Engineering, Electronics Engineering, Engineering Calculator, Circuit Analysis, AI Engineering Tutor, Electronics Learning, Python Engineering Projects.
+
+**Live Website:** https://electrocalc-ai.streamlit.app/
 
 ## 🚀 Features
 
