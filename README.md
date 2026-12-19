@@ -26,7 +26,7 @@ ElectroCalc AI is an intelligent learning platform designed for engineering stud
 
 ## 🌐 Live Application
 
-[Open ElectroCalc AI](https://electrocalcai-nurxcgswoampnzulh72hth.streamlit.app/)
+[Open ElectroCalc AI](https://electrocalc-ai.streamlit.app/)
 
 ## 👨‍💻 Developer
 
