@@ -789,7 +789,7 @@ st.markdown("""
 <div class="main-title">⚡ ElectroCalc AI</div>
 
 <div class="subtitle">
-Your Smart Electronics Engineering Assistant
+AI-powered electrical and electronics engineering calculators, formula library, circuit simulators, and AI learning tools for students.
 </div>
 """, unsafe_allow_html=True)
 
